@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Chrome Vault
+Comment=Unlock a separate encrypted personal Chrome profile
+Exec=/usr/bin/python3 -I "@BASE@/vault.py"
+Icon=@BASE@/vault.svg
+Terminal=false
+Categories=Network;WebBrowser;
+StartupWMClass=ChromeVault
+StartupNotify=false
